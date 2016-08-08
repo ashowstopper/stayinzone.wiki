@@ -1,3 +1,3 @@
-# 1.0
+# Intro
 * Intent recognition
 * Service cosumption
